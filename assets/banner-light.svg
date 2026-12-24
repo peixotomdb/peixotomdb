@@ -15,5 +15,5 @@
   <text x="64" y="262" class="name" textLength="1072" lengthAdjust="spacingAndGlyphs">LUÍS PEIXOTO</text>
   <rect x="64" y="298" width="1072" height="1" fill="#d1d1d1"/>
   <text x="64" y="352" class="tag">I make the impossible boring.</text>
-  <text x="1136" y="350" class="label" text-anchor="end"><tspan class="num">01</tspan> JAVA   <tspan class="num">02</tspan> SPRING BOOT   <tspan class="num">03</tspan> MICROSERVICES   <tspan class="num">04</tspan> KAFKA   <tspan class="num">05</tspan> KUBERNETES</text>
+  <text x="1136" y="350" class="label" text-anchor="end"><tspan class="num">01</tspan> JAVA   <tspan class="num">02</tspan> SPRING BOOT   <tspan class="num">03</tspan> MICROSERVICES   <tspan class="num">04</tspan> KAFKA   <tspan class="num">05</tspan> OAUTH2</text>
 </svg>
