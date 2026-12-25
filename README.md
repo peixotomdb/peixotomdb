@@ -11,11 +11,11 @@
 
 ---
 
-Nearly four years building secure, high-scale platforms for mobility, sustainability and defence.
+Nearly four years and 30+ microservices built or owned, across mobility, sustainability and defence platforms.
 
-- **Now** · lead engineer of a defence geospatial intelligence platform: 18 Kotlin and Spring Boot services, gRPC and Kafka, PostGIS and TimescaleDB, Kubernetes and ArgoCD, air-gapped.
+- **Now** · lead engineer of a defence geospatial intelligence platform: 20 Kotlin and Spring Boot services, gRPC and Kafka, PostGIS and TimescaleDB, self-hosted and air-gapped.
 - **Before** · most of a sustainability platform's backend, 10+ services, including its OAuth2/OIDC authorization server. Cached authentication in Redis: every request from **300 ms to 14 ms**.
-- **Earlier** · an award-winning mobility platform of 25+ services over hundreds of millions of records. Became the go-to engineer when the lead developers left.
+- **Earlier** · an award-winning mobility platform of 25+ services over hundreds of millions of records. Became the go-to engineer when the lead developers left, and mentored the two who came next.
 
 ## Projects
 
@@ -58,7 +58,7 @@ Nearly four years building secure, high-scale platforms for mobility, sustainabi
 | **Backend** | Spring Boot · Spring Security · Spring Cloud · JPA/Hibernate · REST · gRPC · OpenAPI |
 | **Security** | OAuth2/OIDC · JWT/JWKS · Keycloak · RBAC · mandatory access control |
 | **Data & messaging** | PostgreSQL · PostGIS · TimescaleDB · MongoDB · Redis · Apache Kafka · RabbitMQ · MQTT |
-| **Infrastructure** | Docker · Kubernetes · ArgoCD · GitLab CI/CD · GCP · Grafana · Prometheus · SonarQube |
+| **Infrastructure** | Docker · Docker Compose · ArgoCD · GitLab CI/CD · GCP · Grafana · Prometheus · SonarQube |
 
 ## How I work
 
